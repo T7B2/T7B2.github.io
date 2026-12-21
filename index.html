@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Темерлан · ИИ для бизнеса простым языком</title>
+  <meta name="description" content="Темерлан — практик по внедрению искусственного интеллекта в бизнес. Локальные модели вместо десятков платных ИИ-агентов, реальные кейсы и бесплатные мастер-классы.">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:title" content="Темерлан · ИИ для бизнеса простым языком">
+  <meta property="og:description" content="Локальные модели вместо десятков платных ИИ-агентов. Реальные кейсы и бесплатные мастер-классы.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236A4BC4'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='32' fill='white' text-anchor='middle'%3EТ%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <!-- Нужен, когда страничка открывается как Mini App в Telegram. В обычном браузере ничего не делает. -->
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+
+<!--
+  ================= ЗДЕСЬ МЕНЯТЬ ССЫЛКИ =================
+  Впишите свои ссылки между кавычками. Пустые ("") кнопки скрываются сами.
+-->
+<script>
+  window.LINKS = {
+    telegram:    "",   // канал или группа, например https://t.me/your_channel
+    telegramDm:  "",   // личка для записи, например https://t.me/your_username
+    instagram:   "",   // например https://instagram.com/your_name
+    youtube:     "",
+    tiktok:      "",
+    threads:     "",
+    masterclass: "",   // куда записываться на мастер-класс (бот, форма, личка). Пусто = берётся telegramDm, потом telegram
+    email:       ""    // например name@gmail.com
+  };
+  window.MASTERCLASS_DATE = "в ближайшее воскресенье"; // например "28 декабря, 19:00 (Алматы)"
+</script>
+
+<div class="page">
+
+  <header class="top">
+    <div class="avatar" aria-hidden="true">Т</div>
+    <div>
+      <p class="name">Темерлан</p>
+      <p class="tagline">ИИ для бизнеса простым языком</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Один свой ИИ вместо пятидесяти платных агентов</h1>
+      <p class="lead">Показываю на реальных кейсах, как внедрить искусственный интеллект в работу компании так, чтобы он не съедал бюджет, время и внимание. Сам настроил локальную модель, которая работает на меня и обходится в 0 ₸ в месяц.</p>
+      <div class="cta">
+        <a class="btn primary" data-link="masterclass" href="#">Записаться на мастер-класс</a>
+        <a class="btn" data-link="telegram" href="#">Читать в Telegram</a>
+      </div>
+      <p class="note" id="mc-date"></p>
+    </section>
+
+    <section aria-labelledby="about-title">
+      <h2 id="about-title">Обо мне</h2>
+      <div class="text">
+        <p>Работал в FMCG-компании и вместо набора разрозненных ИИ-агентов построил там целую систему управления: логистика и продажи обмениваются данными сами, заказы отрабатываются быстрее, люди меньше делают руками.</p>
+        <p>Полгода собирал агентов, пока не понял главное: их не нужно 50. Это дорого, долго и зависит от чужих сервисов. Если Claude или ChatGPT отключатся, вся система встанет. Локальная модель принадлежит вам, работает только на вас и не берёт плату за каждый запрос.</p>
+        <p>Здесь и в соцсетях делюсь тем, что проверил сам: без воды, с цифрами и понятными шагами.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="topics-title">
+      <h2 id="topics-title">О чём рассказываю</h2>
+      <ul class="cards">
+        <li>
+          <span class="card-title">Локальные модели вместо ИИ-агентов</span>
+          <span>Почему агенты устаревают, сколько они стоят на самом деле и как запустить свою модель на своём компьютере.</span>
+        </li>
+        <li>
+          <span class="card-title">Сначала анализ, потом автоматизация</span>
+          <span>Как понять, что в бизнесе действительно стоит отдать ИИ, а что лучше не трогать.</span>
+        </li>
+        <li>
+          <span class="card-title">Клиенты и переписка</span>
+          <span>Как ИИ отвечает клиентам живым языком, а не «машинным», и не теряет заявки.</span>
+        </li>
+        <li>
+          <span class="card-title">Финансы и бухгалтерия</span>
+          <span>Первое, что я автоматизировал бы в малом и среднем бизнесе.</span>
+        </li>
+        <li>
+          <span class="card-title">Онлайн-магазины и маркетплейсы</span>
+          <span>Анализ рынка и конкурентов на Kaspi и других площадках до того, как вложить деньги.</span>
+        </li>
+        <li>
+          <span class="card-title">Обучение команды</span>
+          <span>Интеграторов на всех не хватит. Быстрее научить своих сотрудников работать с ИИ.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="mc" aria-labelledby="mc-title">
+      <h2 id="mc-title">Бесплатный мастер-класс</h2>
+      <p>Разберём, как перейти от десятков платных агентов к одной своей модели, сколько это стоит и с чего начать именно вашему бизнесу. Участники уходят со своим планом.</p>
+      <a class="btn primary" data-link="masterclass" href="#">Записаться</a>
+    </section>
+
+    <section aria-labelledby="faq-title">
+      <h2 id="faq-title">Частые вопросы</h2>
+      <details>
+        <summary>Чем ИИ-агент отличается от локальной модели?</summary>
+        <p>Агент привязан к чужой модели: за каждый запрос вы платите, и он умеет только свою узкую задачу. Локальная модель это ваша собственность. Вы один раз её настраиваете и контролируете, и она закрывает много задач сразу.</p>
+      </details>
+      <details>
+        <summary>Сколько это стоит?</summary>
+        <p>Основные расходы разовые: компьютер и настройка. Ежемесячно платить за токены не нужно. Моя модель обходится в 0 ₸ в месяц.</p>
+      </details>
+      <details>
+        <summary>Подойдёт ли это моему бизнесу?</summary>
+        <p>Сегодня ИИ можно применить почти в любом бизнесе, но не везде сразу и целиком. Поэтому начинаю с разбора: где у вас болит и что действительно стоит автоматизировать.</p>
+      </details>
+      <details>
+        <summary>Мне нужно разбираться в программировании?</summary>
+        <p>Нет. Объясняю простым языком и показываю по шагам.</p>
+      </details>
+    </section>
+
+    <section aria-labelledby="links-title">
+      <h2 id="links-title">Где меня читать</h2>
+      <ul class="links">
+        <li><a data-link="telegram" href="#">Telegram</a></li>
+        <li><a data-link="instagram" href="#">Instagram</a></li>
+        <li><a data-link="youtube" href="#">YouTube</a></li>
+        <li><a data-link="tiktok" href="#">TikTok</a></li>
+        <li><a data-link="threads" href="#">Threads</a></li>
+        <li><a data-link="telegramDm" href="#">Написать лично</a></li>
+        <li><a data-link="email" href="#">Почта</a></li>
+      </ul>
+      <p class="note" id="links-empty" hidden>Ссылки скоро появятся.</p>
+    </section>
+  </main>
+
+  <footer>© <span id="year">2026</span> Темерлан</footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

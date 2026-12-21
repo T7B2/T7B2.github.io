@@ -1,0 +1,148 @@
+:root {
+  --bg: #FFFFFF;
+  --card: #F6F5FA;
+  --ink: #45484F;
+  --ink-strong: #24262B;
+  --muted: #6E717A;
+  --rule: #EAEAEC;
+  --accent: #6A4BC4;
+  --on-accent: #FFFFFF;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16171A;
+    --card: #1F2024;
+    --ink: #C9CBD1;
+    --ink-strong: #F0F1F3;
+    --muted: #8E919A;
+    --rule: #2A2C31;
+    --accent: #A58DF2;
+    --on-accent: #16171A;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Manrope', system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+p { margin: 0; }
+[hidden] { display: none !important; }
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 20px calc(56px + env(safe-area-inset-bottom));
+}
+
+/* Шапка */
+.top { display: flex; align-items: center; gap: 14px; }
+.avatar {
+  width: 52px; height: 52px; flex: none;
+  border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--accent); color: var(--on-accent);
+  font-size: 22px; font-weight: 700;
+  overflow: hidden;
+}
+.avatar img { width: 100%; height: 100%; object-fit: cover; }
+.name { font-size: 18px; font-weight: 700; color: var(--ink-strong); line-height: 1.3; }
+.tagline { font-size: 14px; color: var(--muted); line-height: 1.4; }
+
+main section { margin-top: 48px; }
+main section.hero { margin-top: 36px; }
+
+h1 {
+  margin: 0 0 14px;
+  font-size: clamp(28px, 7vw, 40px);
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink-strong);
+}
+h2 {
+  margin: 0 0 14px;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--ink-strong);
+}
+.lead { font-size: 17px; }
+.text { display: flex; flex-direction: column; gap: 14px; }
+.note { margin-top: 12px; font-size: 14px; color: var(--muted); }
+
+/* Кнопки */
+.cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: 12px 20px;
+  border-radius: 12px;
+  border: 1.5px solid var(--accent);
+  font-weight: 600; font-size: 15.5px; line-height: 1.3;
+  text-align: center;
+}
+.btn:hover { text-decoration: none; opacity: .9; }
+.btn.primary { background: var(--accent); color: var(--on-accent); }
+
+@media (max-width: 520px) {
+  .cta .btn { flex: 1 1 100%; }
+}
+
+/* Темы */
+.cards {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px;
+}
+.cards li {
+  background: var(--card);
+  border-radius: 14px;
+  padding: 16px 18px;
+  display: flex; flex-direction: column; gap: 4px;
+  font-size: 15px; line-height: 1.55;
+}
+.card-title { font-weight: 700; color: var(--ink-strong); }
+
+/* Мастер-класс */
+.mc {
+  background: var(--card);
+  border-radius: 18px;
+  padding: 24px 20px;
+}
+.mc p { margin-bottom: 18px; }
+
+/* Вопросы */
+details { border-top: 1px solid var(--rule); padding: 14px 0; }
+details:last-of-type { border-bottom: 1px solid var(--rule); }
+summary {
+  cursor: pointer; list-style: none;
+  font-weight: 600; color: var(--ink-strong);
+  display: flex; justify-content: space-between; gap: 12px;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; color: var(--accent); font-size: 20px; line-height: 1.2; }
+details[open] summary::after { content: "–"; }
+details p { margin-top: 8px; }
+
+/* Ссылки */
+.links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.links a {
+  display: inline-block; padding: 8px 14px;
+  border: 1px solid var(--rule); border-radius: 999px;
+  font-weight: 600; font-size: 15px;
+}
+.links a:hover { border-color: var(--accent); text-decoration: none; }
+
+footer { margin-top: 56px; font-size: 13px; color: var(--muted); }
+
+/* Внутри Telegram: чуть плотнее сверху */
+.tg .page { padding-top: 20px; }
