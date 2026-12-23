@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Проекты · Темерлан</title>
+  <meta name="description" content="Проекты и разборы Темерлана: внедрение ИИ в бизнес, локальные модели, автоматизация процессов. Без раскрытия конфиденциальных данных.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236A4BC4'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='32' fill='white' text-anchor='middle'%3EТ%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Lora:ital,wght@1,500&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="projects.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body class="projects-page">
+
+<!-- Ссылки берутся из того же блока, что и на главной. Меняйте их и тут, и в index.html. -->
+<script>
+  window.LINKS = {
+    telegram:    "",
+    telegramDm:  "",
+    instagram:   "",
+    youtube:     "",
+    tiktok:      "",
+    threads:     "",
+    masterclass: "",
+    email:       ""
+  };
+</script>
+
+<header class="nav">
+  <a class="brand" href="index.html"><span class="avatar sm" aria-hidden="true">Т</span>Темерлан</a>
+  <nav aria-label="Основное">
+    <a href="projects.html" aria-current="page">Проекты</a>
+    <a href="index.html#about-title">Обо мне</a>
+    <a class="btn primary sm" data-link="masterclass" href="#">Записаться</a>
+  </nav>
+</header>
+
+<div class="wrap">
+  <section class="p-hero">
+    <p class="eyebrow">Портфолио проектов</p>
+    <h1>ИИ, который <em>работает</em> на бизнес, а не наоборот</h1>
+    <p class="lead">Внедрённые системы, моя собственная инфраструктура и разборы решений для разных отраслей. Названия компаний, цифры клиентов и внутренние данные не раскрываю.</p>
+    <a class="arrow-link" href="#list">Смотреть <span id="hero-count">все проекты</span> ↓</a>
+  </section>
+
+  <section class="filters" id="list" aria-labelledby="filters-title">
+    <h2 id="filters-title" class="visually-hidden">Поиск по проектам</h2>
+    <div class="chips" role="group" aria-label="Категории" id="chips"></div>
+    <div class="filter-row">
+      <label class="search">
+        <span class="visually-hidden">Поиск по проектам</span>
+        <input type="search" id="q" placeholder="Поиск по проектам" autocomplete="off">
+      </label>
+      <span class="count" id="count" aria-live="polite"></span>
+    </div>
+  </section>
+
+  <ul class="grid" id="grid"></ul>
+  <p class="empty" id="empty" hidden>Ничего не нашлось. Попробуйте другой запрос или категорию.</p>
+
+  <section class="closing" aria-labelledby="closing-title">
+    <h2 id="closing-title">Хотите так же в своём бизнесе?</h2>
+    <div class="founder">
+      <span class="avatar lg" aria-hidden="true">Т</span>
+      <div>
+        <p class="f-name">Темерлан</p>
+        <p class="f-role">Практик по внедрению ИИ в бизнес</p>
+        <p class="f-bio">Строил ИИ-систему управления в FMCG-компании, держу свою локальную модель. Объясняю простым языком.</p>
+      </div>
+    </div>
+    <div class="cta">
+      <a class="btn primary" data-link="masterclass" href="#">Прийти на бесплатный мастер-класс</a>
+      <a class="btn" data-link="telegramDm" href="#">Написать в Telegram</a>
+      <a class="btn" data-link="email" href="#">Написать на почту</a>
+    </div>
+  </section>
+
+  <footer>© <span id="year">2026</span> Темерлан · ИИ для бизнеса простым языком</footer>
+</div>
+
+<script src="projects.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

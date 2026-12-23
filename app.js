@@ -16,13 +16,14 @@
     if (/^https?:/.test(url)) { a.target = "_blank"; a.rel = "noopener"; }
   });
 
-  var visibleLinks = document.querySelectorAll(".links li:not([hidden])").length;
-  document.getElementById("links-empty").hidden = visibleLinks > 0;
+  var empty = document.getElementById("links-empty");
+  if (empty) empty.hidden = document.querySelectorAll(".links li:not([hidden])").length > 0;
 
   var d = document.getElementById("mc-date");
   if (d && L.masterclass) d.textContent = "Ближайший мастер-класс: " + (window.MASTERCLASS_DATE || "");
 
-  document.getElementById("year").textContent = new Date().getFullYear();
+  var y = document.getElementById("year");
+  if (y) y.textContent = new Date().getFullYear();
 
   // Режим Telegram Mini App: цвета темы Telegram и ссылки через Telegram
   var tg = window.Telegram && window.Telegram.WebApp;
